@@ -1,8 +1,6 @@
-# SujhavMitra – Flask Backend
+# SujhavMitra
 
-**SujhavMitra** is an intelligent recommendation system backend built with Flask that provides personalized book and movie recommendations using machine learning models. The system features user authentication, JWT-based authorization, collaborative filtering, and content-based recommendation algorithms.
-
----
+**SujhavMitra** is an intelligent recommendation system featuring a Flask backend and React frontend that provides personalized book and movie recommendations using machine learning models. The system features user authentication, JWT-based authorization, collaborative filtering, and content-based recommendation algorithms.
 
 ## 🚀 Features
 
@@ -31,10 +29,14 @@
 - Comprehensive error handling
 - Input validation and sanitization
 - Activity logging system
+- Responsive React frontend with modern UI
+- Real-time search and filtering
 
 ---
 
 ## 🛠️ Tech Stack
+
+**Backend**
 
 - **Backend Framework**: Flask (Python 3.7+)
 - **Database**: MySQL with mysql-connector
@@ -42,6 +44,16 @@
 - **Machine Learning**: Scikit-learn, Pandas, NumPy
 - **Data Processing**: Pickle for model serialization
 - **HTTP**: CORS enabled for cross-origin requests
+
+**Frontend**
+
+- **Framework**: React 18+
+- **Routing**: React Router DOM
+- **HTTP** Client: Axios
+- **Styling**: CSS3 with modern design patterns
+- **State Management**: React Hooks (useState, useEffect, useContext)
+- **Icons**: Custom SVG icons or icon libraries
+- **Build Tool**: Create React App / Vite
 
 ---
 
